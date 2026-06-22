@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="155.001" height="113.083" viewBox="0 0 155.001 113.083">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#f5947a"/>
+      <stop offset="1" stop-color="#f5d37a"/>
+    </linearGradient>
+    <filter id="합치기_1" x="0" y="0" width="155.001" height="113.083" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.361"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#합치기_1)">
+    <path id="합치기_1-2" data-name="합치기 1" d="M113,160.75c7.482-3.253,12.106-8.834,13.048-12.75H126a41,41,0,1,1,0-82h55a41,41,0,1,1,0,82H146.423c-7.613,11.337-21.66,13.084-28.879,13.084A19.471,19.471,0,0,1,113,160.75Z" transform="translate(-76 -60)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

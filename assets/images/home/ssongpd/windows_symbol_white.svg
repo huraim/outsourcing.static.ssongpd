@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="40" viewBox="0 0 32 40">
+  <g id="그룹_11415" data-name="그룹 11415" transform="translate(-881 -636)">
+    <rect id="사각형_2803" data-name="사각형 2803" width="32" height="40" transform="translate(881 636)" fill="rgba(255,255,255,0)"/>
+    <g id="그룹_2283" data-name="그룹 2283" transform="translate(883.8 643.3)">
+      <path id="패스_2812" data-name="패스 2812" d="M123.726,149.378V139.134l-10.862,1.291v8.952Z" transform="translate(-112.864 -137.286)" fill="#fff"/>
+      <path id="패스_2813" data-name="패스 2813" d="M244.2,131.193H258.5V119.1L244.2,120.8Z" transform="translate(-232.086 -119.101)" fill="#fff"/>
+      <path id="패스_2814" data-name="패스 2814" d="M123.726,263.769H112.864v8.775l10.862,1.291Z" transform="translate(-112.864 -250.421)" fill="#fff"/>
+      <path id="패스_2815" data-name="패스 2815" d="M244.2,263.769v10.215l14.295,1.7V263.769Z" transform="translate(-232.086 -250.421)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

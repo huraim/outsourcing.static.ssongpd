@@ -1,0 +1,15 @@
+<svg id="그룹_9824" data-name="그룹 9824" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="66" height="66" viewBox="0 0 66 66">
+  <defs>
+    <filter id="list-music-solid" x="5.951" y="5.585" width="54.464" height="54.464" filterUnits="userSpaceOnUse">
+      <feOffset input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-color="#fff" flood-opacity="0"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect id="사각형_2344" data-name="사각형 2344" width="66" height="66" fill="#0f0f0f" opacity="0"/>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#list-music-solid)">
+    <path id="list-music-solid-2" data-name="list-music-solid" d="M2.277,18.168h15.96a2.222,2.222,0,0,0,2.274-2.215,2.278,2.278,0,0,0-2.277-2.28H2.277A2.225,2.225,0,0,0,0,15.889,2.319,2.319,0,0,0,2.277,18.168Zm0-9.116h15.96a2.226,2.226,0,0,0,2.274-2.216,2.28,2.28,0,0,0-2.277-2.28H2.277A2.278,2.278,0,0,0,0,6.835,2.227,2.227,0,0,0,2.277,9.052ZM9.116,22.726H2.277a2.28,2.28,0,0,0,0,4.559H9.116a2.225,2.225,0,0,0,2.279-2.216A2.332,2.332,0,0,0,9.116,22.726ZM33.544.094l-6.882,2.03A2.275,2.275,0,0,0,25.069,4.3V25.64a10.629,10.629,0,0,0-3.418-.57c-4.407,0-7.976,2.555-7.976,5.7s3.568,5.695,7.976,5.695,7.976-2.555,7.976-5.7V10.547l5.2-1.523a2.286,2.286,0,0,0,1.638-2.191V2.276A2.275,2.275,0,0,0,33.544.094Z" transform="translate(14.95 14.59)" fill="rgba(96,96,96,0.84)"/>
+  </g>
+</svg>

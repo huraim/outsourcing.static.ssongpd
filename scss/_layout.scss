@@ -1,0 +1,22 @@
+// Rails application.html.erb: nanum-square-r → application.css 순서
+@import '../../1_RailsLegacy/app/assets/stylesheets/vendor/nanum-square-r';
+@import '../../1_RailsLegacy/app/assets/stylesheets/vendor/bootstrap.min';
+@import '../../1_RailsLegacy/app/assets/stylesheets/vendor/icons-fonts';
+@import '../../1_RailsLegacy/app/assets/stylesheets/vendor/dark_mode/reset';
+@import '../../1_RailsLegacy/app/assets/stylesheets/vendor/bootstrap4_partial';
+@import 'footer';
+@import '../../1_RailsLegacy/app/assets/stylesheets/vendor/header';
+@import '../../1_RailsLegacy/app/assets/stylesheets/vendor/tablet_layout';
+@import '../../1_RailsLegacy/app/assets/stylesheets/vendor/mobile_layout';
+@import '../../1_RailsLegacy/app/assets/stylesheets/vendor/dark_mode/default';
+@import '../../1_RailsLegacy/app/assets/stylesheets/vendor/dark_mode/wide_inner';
+@import '../../1_RailsLegacy/app/assets/stylesheets/vendor/dark_mode/ssongpd_theme';
+
+// service_remote_bar 미사용 정적 사이트: GNB 높이(70px)만 반영
+.wrapper {
+  padding-top: 70px;
+
+  @media only screen and (max-width: 991px) {
+    padding-top: 0;
+  }
+}

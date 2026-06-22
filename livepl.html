@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="assets/icons/favicon_256.png">
+  <title>뮤팟 | 프리미엄 배경음악 서비스</title>
+  <meta name="description" content="영상에 날개를 달아주는 배경음악 서비스 뮤팟. 뮤팟에서 유튜브에 당신의 영상에 품격을 높여줄 음악을 찾아보세요. 뮤팟과 함께 음악 저작권으로부터 자유로워지세요">
+  <meta property="og:title" content="뮤팟 | 프리미엄 배경음악 서비스">
+  <meta property="og:description" content="영상에 날개를 달아주는 배경음악 서비스 뮤팟. 뮤팟에서 유튜브에 당신의 영상에 품격을 높여줄 음악을 찾아보세요. 뮤팟과 함께 음악 저작권으로부터 자유로워지세요">
+  <link rel="stylesheet" href="css/livepl.css">
+</head>
+<body>
+<header id="nav" class="header">
+  <div class="pc-gnb">
+    <div class="up-gnb">
+      <div class="up-gnb-inner-relative">
+        <div class="mobile_logo_area">
+          <a href="index.html" class="logo-btn" data-allow-navigate>
+            <img src="assets/icons/logo_full_white.svg" class="logo-img" alt="Logo">
+          </a>
+        </div>
+
+        <div class="gnb-left-content">
+          <div class="logo-area">
+            <h1 id="logo">
+              <a href="index.html" class="logo-btn" data-allow-navigate>
+                <img src="assets/icons/logo_full_white.svg" class="logo-img" alt="Logo">
+              </a>
+            </h1>
+          </div>
+
+          <div class="one-depth-menu-area">
+            <ul class="one-depth-menu-area-ul">
+              <li class="one-depth-menu-area-li">
+                <a href="#" class="background-music-btn one-depth-btn" data-url="/song" data-no-navigate>배경음악</a>
+                <div class="two-depth-menu-area">
+                  <ul class="background-music-two-depth">
+                    <li><a href="#" class="background-music-two-depth-btn" data-no-navigate>배경음악</a></li>
+                    <li><a href="#" class="background-music-two-depth-btn" data-no-navigate>테마브금</a></li>
+                    <li><a href="#" class="background-music-two-depth-btn" data-no-navigate>릴스‧틱톡‧쇼츠</a></li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="one-depth-menu-area-li">
+                <a href="#" class="sound-effect-btn one-depth-btn" data-url="/sound-effects" data-no-navigate>효과음</a>
+                <div class="two-depth-menu-area">
+                  <ul class="sound-effec-two-depth">
+                    <li><a href="#" class="sound-effec-two-depth-btn" data-no-navigate>효과음</a></li>
+                    <li><a href="#" class="sound-effec-two-depth-btn" data-no-navigate>밈 효과음</a></li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="one-depth-menu-area-li">
+                <a href="#" class="video-temp-btn one-depth-btn" data-url="/home" data-no-navigate>영상소스</a>
+                <div class="two-depth-menu-area">
+                  <ul class="video-temp-btn-two-depth">
+                    <li><a href="#" class="benefit-two-depth-btn" data-no-navigate>폰트</a></li>
+                    <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>자막템플릿</a></li>
+                    <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>영상이펙트</a></li>
+                    <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>썸네일</a></li>
+                    <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>영상테두리</a></li>
+                    <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>트랜지션</a></li>
+                    <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>AI 이미지</a></li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="one-depth-menu-area-li">
+                <a href="#" class="one-depth-btn" data-url="/tts" data-no-navigate>AI 보이스<strong class="beta_label">BETA</strong></a>
+                <div class="two-depth-menu-area">
+                  <ul class="video-temp-btn-two-depth">
+                    <li><a href="#" class="benefit-two-depth-btn" data-no-navigate>AI 보이스</a></li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="one-depth-menu-area-li">
+                <a href="#" class="video-temp-btn one-depth-btn" data-no-navigate>고객사례</a>
+                <div class="two-depth-menu-area">
+                  <ul>
+                    <li><a href="#" data-no-navigate>고객사례</a></li>
+                    <li><a href="#" data-no-navigate>편집자 PICK📂</a></li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="one-depth-menu-area-li">
+                <a href="#" class="customer-service-btn one-depth-btn" data-url="/qna/music_copyright" data-no-navigate>고객센터</a>
+                <div class="two-depth-menu-area">
+                  <ul class="customer-service-two-depth">
+                    <li><a href="#" class="customer-service-two-depth-btn" data-no-navigate>라이선스 안내</a></li>
+                    <li><a href="#" class="customer-service-two-depth-btn" data-no-navigate>자주 묻는 질문</a></li>
+                    <li><a href="#" class="customer-service-two-depth-btn" data-no-navigate>정보 게시판</a></li>
+                    <li><a href="#" class="benefit-two-depth-btn" data-no-navigate>이벤트‧혜택</a></li>
+                    <li><a href="#" class="benefit-two-depth-btn referral_btn" data-no-navigate>친구 추천 <span>현금💸</span></a></li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="gnb-right-content not_login">
+          <div class="gnb_company_btn gnb_text_btn">
+            <img src="assets/icons/gnb_building_img.svg" class="gnb_company_building_img" alt="gnb_company_building_img">
+            기업문의
+            <div class="gnb_company_menu_area">
+              <ul class="gnb_company_menu_ul">
+                <li class="gnb_company_menu_li">
+                  <a class="gnb_company_menu_btn" href="#" data-no-navigate target="_blank">서비스 소개서</a>
+                </li>
+                <li class="gnb_company_menu_li">
+                  <a class="gnb_company_menu_btn" href="#" data-no-navigate>기업 이용안내</a>
+                </li>
+                <li class="gnb_company_menu_li">
+                  <a class="gnb_company_menu_btn" href="#" data-no-navigate target="_blank">구매 문의 💳</a>
+                </li>
+                <li class="gnb_company_menu_li">
+                  <a class="gnb_company_menu_btn" href="#" data-no-navigate>제작 문의 🎵</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <a class="gnb_price_btn gnb_text_btn" href="#" data-no-navigate>가격안내</a>
+          <span class="gnb_price_section_line"></span>
+
+          <div class="login-btn-area">
+            <ul>
+              <li><a href="#" class="login-btn" data-no-navigate>로그인</a></li>
+            </ul>
+          </div>
+
+          <a href="#" class="subscribe-btn" data-no-navigate>무료체험</a>
+          <a href="#" class="subscribe-btn onlyTablet" data-no-navigate>가격</a>
+
+          <div class="global_volume">
+            <div class="global_volume_img_area">
+              <img src="assets/icons/gnb_volume_default.svg" class="global_volume_icon_default" alt="volume">
+              <img src="assets/icons/gnb_volume_active.svg" class="global_volume_icon_active" alt="volume">
+            </div>
+            <div class="global_volume_sub_release">
+              <div class="global_volume_sub_area">
+                <input type="range" id="global_volume" value="50">
+              </div>
+            </div>
+          </div>
+
+          <div class="global_lang_area">
+            <label class="global_lang_label" for="global_lang">
+              <select name="language" id="global_lang">
+                <option value="kr" selected>KR</option>
+                <option value="en">EN</option>
+                <option value="jp">JP</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="gnb_hamburger_btn">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="mobile-gnb">
+  <div class="mobile-gnb-header">
+    <a href="index.html" class="mobile-logo-btn" data-allow-navigate>
+      <img src="assets/icons/mobile_menu_logo_full_white.svg" class="mobile-menu-logo-img" alt="mobile-menu-Logo">
+    </a>
+    <p>영상제작자를 위한 안전한 배경음악</p>
+  </div>
+
+  <div class="mobile-gnb-user-login">
+    <a href="#" class="mobile-login-btn" data-no-navigate>로그인</a>
+    <a href="#" class="mobile-signup-btn" data-no-navigate>회원가입</a>
+  </div>
+
+  <ul class="mobile-gnb-menu">
+    <li class="mobile-one-depth">
+      <div class="mobile-one-depth-inner">
+        <div class="mobile-one-depth-btn">배경음악<img src="assets/icons/arrow-down.svg" class="arrow-down-img" alt="arrow-down"></div>
+        <div class="mobile-two-depth">
+          <ul>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate>배경음악</a></li>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate>테마브금</a></li>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate>릴스‧틱톡‧쇼츠</a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+
+    <li class="mobile-one-depth">
+      <div class="mobile-one-depth-inner">
+        <div class="mobile-one-depth-btn">효과음<img src="assets/icons/arrow-down.svg" class="arrow-down-img" alt="arrow-down"></div>
+        <div class="mobile-two-depth">
+          <ul>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate>효과음</a></li>
+            <li><a href="#" class="sound-effec-two-depth-btn" data-no-navigate>밈 효과음</a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+
+    <li class="mobile-one-depth">
+      <div class="mobile-one-depth-inner">
+        <div class="mobile-one-depth-btn">영상소스<img src="assets/icons/arrow-down.svg" class="arrow-down-img" alt="arrow-down"></div>
+        <div class="mobile-two-depth">
+          <ul>
+            <li><a href="#" class="benefit-two-depth-btn" data-no-navigate>폰트</a></li>
+            <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>자막템플릿</a></li>
+            <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>영상이펙트</a></li>
+            <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>썸네일</a></li>
+            <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>영상테두리</a></li>
+            <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>트랜지션</a></li>
+            <li><a href="#" class="video-temp-btn-two-depth-btn" data-no-navigate>AI 이미지</a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+
+    <li class="mobile-one-depth">
+      <div class="mobile-one-depth-inner">
+        <div class="mobile-one-depth-btn">
+          AI 보이스
+          <strong class="beta_label">BETA</strong>
+          <img src="assets/icons/arrow-down.svg" class="arrow-down-img" alt="arrow-down">
+        </div>
+        <div class="mobile-two-depth">
+          <ul>
+            <li><a href="#" class="benefit-two-depth-btn" data-no-navigate>AI 보이스</a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+
+    <li class="mobile-one-depth">
+      <div class="mobile-one-depth-inner">
+        <div class="mobile-one-depth-btn">고객사례<img src="assets/icons/arrow-down.svg" class="arrow-down-img" alt="arrow-down"></div>
+        <div class="mobile-two-depth">
+          <ul>
+            <li><a href="#" class="benefit-two-depth-btn" data-no-navigate>고객사례</a></li>
+            <li><a href="#" class="benefit-two-depth-btn" data-no-navigate>편집자 PICK📂</a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+
+    <li class="mobile-one-depth">
+      <div class="mobile-one-depth-inner">
+        <div class="mobile-one-depth-btn">고객센터<img src="assets/icons/arrow-down.svg" class="arrow-down-img" alt="arrow-down"></div>
+        <div class="mobile-two-depth">
+          <ul>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate>라이선스 안내</a></li>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate>자주 묻는 질문</a></li>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate>정보게시판</a></li>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate>이벤트‧혜택</a></li>
+            <li><a href="#" class="mobile-two-depth-btn referral_btn" data-no-navigate>친구 추천 <span>현금💸</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+
+    <li class="mobile-one-depth">
+      <div class="mobile-one-depth-inner">
+        <div class="mobile-one-depth-btn">기업문의<img src="assets/icons/arrow-down.svg" class="arrow-down-img" alt="arrow-down"></div>
+        <div class="mobile-two-depth">
+          <ul>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate>서비스 소개서</a></li>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate>기업 이용안내</a></li>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate target="_blank">구매 문의 💳</a></li>
+            <li><a href="#" class="mobile-two-depth-btn" data-no-navigate>제작 문의 🎵</a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+  </ul>
+
+  <ul class="mobile-gnb-user-menu">
+    <li><a href="#" class="mobile-gnb-user-menu-btn" data-no-navigate>멤버십 요금제</a></li>
+    <li><a href="#" class="mobile-gnb-user-menu-btn" data-no-navigate>마이페이지</a></li>
+    <li><a href="#" class="mobile-gnb-user-menu-btn" data-no-navigate>장바구니</a></li>
+  </ul>
+</div>
+
+<div class="dim"></div>
+<div id="content">
+<div class="wrapper middle">
+  <div class="wrapper_inner middle">
+    <section class="ssongpd_title_area ssongpd_section">
+      <div class="ssongpd_text_area">
+        <h1 class="ssongpd_title_text">
+          실시간 방송 모드로<br>
+          스트리밍을 풍성하게.
+        </h1>
+        <div class="ssongpd_sub_text">
+          <span class="ssongpd_sub_text_opacity">음악이 필요한 모든 스트리머에게</span><br>
+          실시간 방송을 풍성하게 하는 쏭피디를 제안합니다.
+          <div class="ssongpd_deco_circle_area">
+            <div class="ssongpd_deco_circle_relative">
+              <div class="ssongpd_deco_circle"></div>
+              <div class="ssongpd_deco_line"></div>
+            </div>
+          </div>
+        </div>
+        <ul class="ssongpd_platform_area">
+          <li class="ssongpd_platform_li">
+            <img src="assets/images/home/ssongpd/ssongpd_twitch.png" alt="ssongpd_twitch" class="ssongpd_twitch">
+            트위치
+          </li>
+          <li class="ssongpd_platform_li">
+            <img src="assets/images/home/ssongpd/ssongpd_youtube.png" alt="ssongpd_youtube" class="ssongpd_youtube">
+            유튜브
+          </li>
+          <li class="ssongpd_platform_li">
+            <img src="assets/images/home/ssongpd/ssongpd_afreeca.png" alt="ssongpd_afreeca" class="ssongpd_afreeca">
+            아프리카
+          </li>
+        </ul>
+        <a class="ssongpd_download_btn pc" href="#" data-no-navigate>
+          <img src="assets/images/home/ssongpd/ssongpd_windows.svg" alt="ssongpd_windows" class="ssongpd_windows">
+          Windows용 설치
+        </a>
+      </div>
+      <div class="ssongpd_video_area">
+        <iframe src="https://www.youtube.com/embed/9TXPL1Vbg9k?autoplay=1&amp;mute=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="쏭피디 소개 영상"></iframe>
+      </div>
+      <a class="ssongpd_download_btn mobile" href="#" data-no-navigate>
+        <img src="assets/images/home/ssongpd/ssongpd_windows.svg" alt="ssongpd_windows" class="ssongpd_windows">
+        Windows용 설치
+      </a>
+    </section>
+
+    <section class="ssongpd_ai_area ssongpd_section">
+      <div class="ssongpd_section_text">
+        AI가 스트리머의<br class="onlyMobileBr"> 현재 방송 상황을 감지합니다.<br>
+        <span class="only_twitch">현재 베타 버전은 트위치만 인지합니다.</span>
+        <div class="ssongpd_deco_circle_area">
+          <div class="ssongpd_deco_circle_relative">
+            <div class="ssongpd_deco_circle"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ssongpd_ai_wrap">
+        <div class="ssongpd_ai_profile">
+          <div class="ssongpd_ai_bubble_wrap">
+            <div class="ssongpd_ai_bubble_relative">
+              <img src="assets/images/home/ssongpd/ssongpd_ai_bubble.svg" alt="ssongpd_ai_bubble" class="ssongpd_ai_bubble">
+              <span class="ssongpd_ai_current_mode">토크</span>
+            </div>
+          </div>
+        </div>
+        <div class="ssongpd_ai_category_area">
+          <ul class="ssongpd_ai_category_ul">
+            <li class="ssongpd_ai_category_li talk active">
+              <span class="category_img"></span>
+              <p class="ssongpd_ai_category_name">토크</p>
+            </li>
+            <li class="ssongpd_ai_category_li theme">
+              <span class="category_img"></span>
+              <p class="ssongpd_ai_category_name">테마</p>
+            </li>
+            <li class="ssongpd_ai_category_li game">
+              <span class="category_img"></span>
+              <p class="ssongpd_ai_category_name">게임</p>
+            </li>
+            <li class="ssongpd_ai_category_li pvp">
+              <span class="category_img"></span>
+              <p class="ssongpd_ai_category_name">PVP</p>
+            </li>
+            <li class="ssongpd_ai_category_li rpg">
+              <span class="category_img"></span>
+              <p class="ssongpd_ai_category_name">RPG</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="ssongpd_type_area ssongpd_section">
+      <div class="ssongpd_section_text">
+        <span>방송 상황에 추천하는</span><br>
+        플레이리스트 종류가 4가지 있습니다.
+        <div class="ssongpd_deco_circle_area">
+          <div class="ssongpd_deco_circle_relative">
+            <div class="ssongpd_deco_circle"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ssongpd_type_wrap">
+        <ul class="ssongpd_type_ul">
+          <li class="ssongpd_type_li talk">
+            <img src="assets/images/home/ssongpd/ssongpd_type_talk.svg" alt="ssongpd_type_talk" class="ssongpd_type_talk">
+            <div class="ssongpd_type_box">
+              <div class="ssongpd_type_box_title">말을 주로 할 때</div>
+              <div class="ssongpd_type_box_contents">
+                <p class="ssongpd_type_sub">
+                  말하는 방송을 할 때,<br>
+                  배경에 쓰기 좋은 음악 목록입니다.
+                </p>
+                <a href="#" class="ssongpd_type_sample_btn" data-no-navigate>
+                  Ex) 나른한 심야 토크 분위기
+                  <img src="assets/images/home/ssongpd/ssongpd_type_sample_btn_dot.svg" alt="ssongpd_type_sample_btn_dot" class="ssongpd_type_sample_btn_dot">
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="ssongpd_type_li step_out">
+            <img src="assets/images/home/ssongpd/ssongpd_type_step_out.svg" alt="ssongpd_type_step_out" class="ssongpd_type_step_out">
+            <div class="ssongpd_type_box">
+              <div class="ssongpd_type_box_title">자리 비웠을 때</div>
+              <div class="ssongpd_type_box_contents">
+                <p class="ssongpd_type_sub">
+                  말을 하지 않을 때,<br>
+                  배경에 쓰기 좋은 음악 목록입니다.
+                </p>
+                <a href="#" class="ssongpd_type_sample_btn" data-no-navigate>
+                  Ex) 활기찬 방송 시작곡
+                  <img src="assets/images/home/ssongpd/ssongpd_type_sample_btn_dot.svg" alt="ssongpd_type_sample_btn_dot" class="ssongpd_type_sample_btn_dot">
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="ssongpd_type_li theme">
+            <img src="assets/images/home/ssongpd/ssongpd_type_theme.svg" alt="ssongpd_type_theme" class="ssongpd_type_theme">
+            <div class="ssongpd_type_box">
+              <div class="ssongpd_type_box_title">순간을 표현할 때</div>
+              <div class="ssongpd_type_box_contents">
+                <p class="ssongpd_type_sub">
+                  20초 가량의 짧은<br>
+                  테마용 음악 목록입니다.
+                </p>
+                <a href="#" class="ssongpd_type_sample_btn" data-no-navigate>
+                  Ex) 뻘하게 웃긴 패배
+                  <img src="assets/images/home/ssongpd/ssongpd_type_sample_btn_dot.svg" alt="ssongpd_type_sample_btn_dot" class="ssongpd_type_sample_btn_dot">
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="ssongpd_type_li my_list">
+            <img src="assets/images/home/ssongpd/ssongpd_type_my_list.svg" alt="ssongpd_type_my_list" class="ssongpd_type_my_list">
+            <div class="ssongpd_type_box">
+              <div class="ssongpd_type_box_title">내가 만든 리스트</div>
+              <div class="ssongpd_type_box_contents">
+                <p class="ssongpd_type_sub">
+                  다른 리스트에 포함된 곡들을<br>
+                  본인이 직접 분류할 수 있습니다.
+                </p>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="ssongpd_custom_area ssongpd_section">
+      <div class="ssongpd_section_text">
+        <span>플레이리스트를 다양한 방법으로</span><br>
+        직접 커스텀하여 경험해보세요.
+
+        <div class="ssongpd_custom_text">
+          <span class="ssongpd_custom_box">구간 편집</span> <span class="ssongpd_custom_box">단축키 설정</span> <span class="ssongpd_custom_box">내 리스트</span> <span class="mobile_hide">까지!</span>
+        </div>
+        <div class="ssongpd_deco_circle_area">
+          <div class="ssongpd_deco_circle_relative">
+            <div class="ssongpd_deco_circle"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ssongpd_custom">
+        <img src="assets/images/home/ssongpd/ssongpd_custom_img.png" alt="ssongpd_custom_img" class="ssongpd_custom_img">
+      </div>
+    </section>
+
+    <section class="ssongpd_footer_area ssongpd_section">
+      <h3 class="ssongpd_footer_title">지금 바로 사용해 보세요!</h3>
+      <a class="ssongpd_download_btn mobile" href="#" data-no-navigate>
+        <img src="assets/images/home/ssongpd/ssongpd_windows.svg" alt="ssongpd_windows" class="ssongpd_windows">
+        Windows용 설치
+      </a>
+      <p class="ssongpd_footer_text">배경음악을 구하기 쉽지 않았던<br class="onlyMobileBr"> 스트리머들의 고민을 함께하겠습니다.</p>
+    </section>
+  </div>
+</div>
+</div>
+<footer class="page-section footer_wrap">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 col-sm-3 col-xs-8">
+        <div class="logo-footer-cont transition-3d-hover">
+          <img class="footer-logo pt-15" src="assets/icons/logo_full_white.svg" alt="logo">
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-3 col-xs-6 widget">
+        <h4>뮤팟 서비스</h4>
+        <ul class="links-list bold a-text-cont">
+          <li><a href="#" data-no-navigate>브랜드 소개</a></li>
+          <li><a href="#" data-no-navigate>요금제 안내</a></li>
+          <li><a href="#" data-no-navigate>배경음악</a></li>
+          <li><a href="#" data-no-navigate>효과음</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 col-sm-3 col-xs-6 widget">
+        <h4>고객센터</h4>
+        <ul class="links-list a-text-cont">
+          <li><a href="#" data-no-navigate>공지사항</a></li>
+          <li><a href="#" data-no-navigate>자주 묻는 질문</a></li>
+          <li><a href="#" data-no-navigate>정보 게시판</a></li>
+          <li><a href="#" data-no-navigate>무료 저작권 문의</a></li>
+          <li><a href="#" data-no-navigate>유튜브 컨텐츠 문의</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 col-sm-3 widget col-xs-12 social_icon_area">
+        <ul class="list-inline social-icon__wrapper">
+          <li>
+            <a href="#" data-no-navigate title="Facebook">
+              <img src="assets/images/layouts/footer/facebook_grey.png" class="social-icon social-icon_fb transition-3d-hover" alt="Facebook">
+            </a>
+          </li>
+          <li>
+            <a href="#" data-no-navigate title="Youtube">
+              <img src="assets/images/layouts/footer/youtube_grey.png" class="social-icon social-icon_yt transition-3d-hover" alt="Youtube">
+            </a>
+          </li>
+          <li>
+            <a href="#" data-no-navigate title="네이버 블로그">
+              <img src="assets/images/layouts/footer/naver_blog_grey.png" class="social-icon social-icon_nb transition-3d-hover" alt="네이버 블로그">
+            </a>
+          </li>
+        </ul>
+
+        <div class="footer_customer_btn_area">
+          <a href="#" class="footer_customer_support_btn" data-no-navigate>
+            <img src="assets/images/layouts/footer/customer_support.svg" alt="customer_support">
+            고객센터
+          </a>
+          <a href="http://www.koscap.or.kr/introduction/vision" class="footer_customer_koscap_btn" data-no-navigate target="_blank">
+            <img src="assets/images/layouts/footer/koscap_ci.png" alt="koscap_ci">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-2-copy-cont clearfix">
+      <div class="text-center">
+        뮤팟은 크리에이터 여러분의 창작활동을 응원합니다 <span class="bar2"></span> <a href="#" data-no-navigate>이용약관</a> <span class="bar2"></span> <a href="#" data-no-navigate>개인정보처리방침</a> <span class="bar2"></span> <a class="a-text d-inline-block" href="mailto:contact@mewpot.com">제휴문의: contact@mewpot.com</a> <br>
+        주식회사 뮤팟 <span class="bar2"></span> 대표이사 조혜림 <span class="bar2"></span> 사업자등록번호 390-81-00955 <span class="bar2"></span> <address class="d-inline">(05626) 서울특별시 송파구 송파대로44길 6, 2층 (송파동, 레이프라자)</address> <br>
+        Copyright © 2018 - <span id="footer-year"></span> MEWPOT Corp. All rights reserved. <span class="bar2"></span> 통신판매업신고번호 2021-서울송파-1967 <br>
+        주식회사 뮤팟의 사전 서면 동의 없이 본 사이트의 일체의 정보, 콘텐츠 및 UI 등을 상업적 목적으로 전재, 전송, 스크래핑 등 무단 사용할 수 없습니다.
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body></html>
